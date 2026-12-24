@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "ba63379afa9f3f9aceb249f1116151080409feecfd31da8b668dca6bc495b5c2",
-  "checked_at": "2026-12-24T02:29:09.651121+00:00",
+  "version": "54a3efee67240f513827a44af395231a73bcc720e0366d0f8df5d8b6ffdf16e8",
+  "checked_at": "2026-12-24T10:08:55.359010+00:00",
   "files": {
     "netease-music": {
       "path": "/rules/netease-music.list",
@@ -13,19 +13,19 @@
       "path": "/rules/tencent-games.list",
       "count": 112,
       "bytes": 3213,
-      "sha256": "fd900632531d83441a4d0944c7610bf18b8d46084897ff1c96fc3db693cb18fa"
+      "sha256": "786d9e04a3addcee49593d924601c8f06a68cab4ffd29278c3b95b404c5ac5b8"
     },
     "tiktok": {
       "path": "/rules/tiktok.list",
       "count": 57,
       "bytes": 1821,
-      "sha256": "7817195ca7210f42076915d4af2d8c23a722365254c37d0d3a02a0d321dff65e"
+      "sha256": "ae9cf45da95be67eb38e3b536e7201ed9cbd0f6aee2639d8d2fd617894e52a2f"
     },
     "douyin": {
       "path": "/rules/douyin.list",
       "count": 78,
       "bytes": 2320,
-      "sha256": "c25c61f1121805f71aaf352fdbc42244c2dbe51b40678855482b4eeccc58d3f0"
+      "sha256": "fe9a0a61a77b7767392c96415ea4625796c56080fdb200a481b6a4cdd0a48645"
     },
     "china-cdn": {
       "path": "/rules/china-cdn.list",
@@ -63,7 +63,7 @@
       "path": "/rules/mihoyo.list",
       "count": 25,
       "bytes": 773,
-      "sha256": "3d41d004f2882d386706fab8fdda5ca92893cd32595094a0b3603dfa3d1375ac"
+      "sha256": "1a584a63d6b29a482776b1959fc79d1570a57c0334fe09b616108373b4757d32"
     },
     "netease-games": {
       "path": "/rules/netease-games.list",
@@ -95,7 +95,7 @@
   },
   "mihomo": {
     "path": "/mihomo/manifest.json",
-    "version": "54d35a75c3d39a151f535c0aac1e23bd9023b0b9f2ee8e1681f012bbfd529a37",
+    "version": "ddd08f13922e1cd247cb6b2d136c0d7d863af33ce7d459c289062e9a4d1dab60",
     "files": 11
   }
 }

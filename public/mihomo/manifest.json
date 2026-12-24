@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "54d35a75c3d39a151f535c0aac1e23bd9023b0b9f2ee8e1681f012bbfd529a37",
-  "source_version": "ba63379afa9f3f9aceb249f1116151080409feecfd31da8b668dca6bc495b5c2",
-  "checked_at": "2026-12-24T02:29:09.651121+00:00",
+  "version": "ddd08f13922e1cd247cb6b2d136c0d7d863af33ce7d459c289062e9a4d1dab60",
+  "source_version": "54a3efee67240f513827a44af395231a73bcc720e0366d0f8df5d8b6ffdf16e8",
+  "checked_at": "2026-12-24T10:08:55.359010+00:00",
   "compiler": "mihomo v1.19.32",
   "profile_sha256": "5f87f7f240ec0314d8049f1ca8983a099b82732029e2f1544fa6cd7fd1d71aad",
   "skipped_user_agent": {
@@ -31,7 +31,7 @@
       "format": "text",
       "count": 112,
       "bytes": 3210,
-      "sha256": "315583e875f07ab62770d67ec7b9a018c56b893d7c5e286a484d993cb5ceb4d6"
+      "sha256": "3d0af2d2e7f30af453407b4a2f5f65a6b2dc00fb4675aeded6b4a5a3a235cdac"
     },
     "tiktok": {
       "path": "/mihomo/tiktok.list",
@@ -39,7 +39,7 @@
       "format": "text",
       "count": 56,
       "bytes": 1799,
-      "sha256": "68ea59a65ec88f0d2db8e745f80d254baa041eeea8be2c2a3c7539821c070bbe"
+      "sha256": "a7911b7ae4b57651752ba597aefe2485f6523806f7de94d1ba6f033dc4917dc0"
     },
     "douyin": {
       "path": "/mihomo/douyin.list",
@@ -47,7 +47,7 @@
       "format": "text",
       "count": 78,
       "bytes": 2317,
-      "sha256": "a017197e22318832b991fa6ebfbcceff18fbfc63968ac6de0785c2260969163b"
+      "sha256": "8faef9e9b3662d20c2511dba90691f5c2fb9dfe2c474e1d75cc5955041f7522c"
     },
     "china-cdn": {
       "path": "/mihomo/china-cdn.list",

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "54a3efee67240f513827a44af395231a73bcc720e0366d0f8df5d8b6ffdf16e8",
-  "checked_at": "2026-12-29T23:28:20.079773+00:00",
+  "version": "98c0cac32148feb540527d8f9e44a7d0be4d1f57f0caa2fcafe81e5f96e99023",
+  "checked_at": "2026-12-30T06:04:54.171778+00:00",
   "files": {
     "netease-music": {
       "path": "/rules/netease-music.list",
@@ -17,9 +17,9 @@
     },
     "tiktok": {
       "path": "/rules/tiktok.list",
-      "count": 57,
-      "bytes": 1821,
-      "sha256": "ae9cf45da95be67eb38e3b536e7201ed9cbd0f6aee2639d8d2fd617894e52a2f"
+      "count": 61,
+      "bytes": 1953,
+      "sha256": "465e05336e3b5d7b404643de73a125e67078f0a3288455982369b62c6e42453d"
     },
     "douyin": {
       "path": "/rules/douyin.list",
@@ -61,9 +61,9 @@
   "supplemental": {
     "mihoyo": {
       "path": "/rules/mihoyo.list",
-      "count": 25,
-      "bytes": 773,
-      "sha256": "1a584a63d6b29a482776b1959fc79d1570a57c0334fe09b616108373b4757d32"
+      "count": 26,
+      "bytes": 801,
+      "sha256": "a7b8599d3a35b68f2ba901e284d4ea8b24de283c5e12a4a739a93402d374162e"
     },
     "netease-games": {
       "path": "/rules/netease-games.list",
@@ -95,7 +95,7 @@
   },
   "mihomo": {
     "path": "/mihomo/manifest.json",
-    "version": "ddd08f13922e1cd247cb6b2d136c0d7d863af33ce7d459c289062e9a4d1dab60",
+    "version": "aa6dbc977c752621749e7ef23a695911939b0793069171bfa9f93a38d239b38b",
     "files": 11
   }
 }
